@@ -40,6 +40,17 @@ Corre en **Windows** (y en Linux/macOS con menos funciones).
 2. **Instalá** el plugin en tu servidor de CS 1.6 (AMX Mod X) o CS2 (CounterStrikeSharp).
 3. **Sumá SentinelBan** para el escaneo automático, los bans y los avisos en el celular.
 
+## Escaneo dentro del servidor (con plugin AMXX)
+
+CheatSweep.exe no es solo un escáner de escritorio: se integra con tu servidor de **CS 1.6** a través del **plugin de AMX Mod X** para escanear **en plena partida**.
+
+- **El jugador** puede escanearse por su cuenta cuando quiera.
+- **El admin** le pide el escaneo al jugador en medio del partido y es **obligatorio** para seguir jugando.
+
+Para que funcione, el jugador **debe tener CheatSweep instalado** y **el juego abierto**: el escaneo corre **de forma local** en su PC. Cuando termina, **el informe se sube solo a la web**, así el admin lo ve al instante.
+
+> **Importante:** el escaneo dentro del servidor **solo funciona con SentinelBan** y **requiere un plan mensual**. El escaneo manual de la PC sigue siendo gratis.
+
 ## SentinelBan: anticheat para tu servidor
 
 Sistema anti-cheat y de administración para comunidades de Counter-Strike: **agente en el servidor**, **panel web** y **app Android**. Incluye baneos (temporales y permanentes), avisos de evasión y de servidor caído, resumen semanal, estadísticas y notificaciones con acciones directas (banear o expulsar).
@@ -49,8 +60,11 @@ Sistema anti-cheat y de administración para comunidades de Counter-Strike: **ag
 **¿Cómo sé si alguien usa cheats en CS 1.6?**
 Escaneá su PC con CheatSweep: te devuelve un puntaje y cada hallazgo explicado. Con SentinelBan, el escaneo se puede disparar automáticamente desde el servidor.
 
+**¿Se puede escanear a un jugador en plena partida?**
+Sí. Con **SentinelBan** (y un plan mensual), el admin pide el escaneo desde el servidor y el jugador —que debe tener **CheatSweep instalado** y el juego abierto— lo corre al instante; el informe se sube solo a la web.
+
 **¿CheatSweep es gratis?**
-La descarga y el escaneo de la PC son gratis. El código del proyecto es privado.
+La descarga y el escaneo manual de la PC son gratis. El **escaneo dentro del servidor** (con el plugin y SentinelBan) **requiere un plan mensual**.
 
 **¿Sirve para CS2 y Minecraft?**
 Sí. Además de **CS 1.6**, cubre **CS2** y **Minecraft** (mods y clientes).
