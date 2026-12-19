@@ -1,27 +1,74 @@
 <div align="center">
-  <img src="https://gnao20.github.io/CheatSweep-frontend/assets/icon.svg" alt="CheatSweep" width="96">
-  <h1>CheatSweep · SentinelBan</h1>
-  <p>Escaner anti-cheat para la PC, app Android y las webs del proyecto.</p>
+  <img src="https://gnao20.github.io/CheatSweep-frontend/assets/icon.svg" alt="CheatSweep: anticheat y escáner de cheats para CS 1.6" width="96">
+  <p><b>Anticheat para CS 1.6 y CS2</b> · escáner de cheats en la PC, plugin de servidor, panel web y app Android.</p>
 </div>
 
-Todo lo relacionado con **Counter-Strike 1.6** (y tambien **CS2** y **Minecraft**): el escaner de la PC, el plugin para servidores, la app de Android y las paginas web.
+**CheatSweep** es un **escáner anti-cheat (anti trampas)** que revisa la **PC del jugador** en busca de software de trampa y devuelve un informe con un puntaje y cada hallazgo explicado. **SentinelBan** es el **anticheat para servidores de Counter-Strike 1.6**: agente en el servidor, panel web y app Android.
+
+Todo lo relacionado con **Counter-Strike 1.6** (y también **CS2** y **Minecraft**): el escáner de la PC, el plugin para servidores, la app de Android y las páginas web.
+
+> Este repositorio es la **página de presentación y descargas**. El código del proyecto es privado.
 
 ## Descargar
 
-| Programa | Para que sirve | Enlace |
+| Programa | Para qué sirve | Enlace |
 |---|---|---|
 | **CheatSweep (PC)** | Escanea tu computadora y te devuelve un informe con puntaje y cada hallazgo explicado. | [**Descargar el instalador (.exe)**](https://github.com/GNAO20/CheatSweep-frontend/releases/latest/download/CheatSweep-Setup.exe) |
-| **App Android (SentinelBan)** | Llevas tu comunidad en el celular: bans, avisos, estadisticas y mas. | [Ver descargas](https://sentinelban.duckdns.org/descargar) |
-| **Plugin de servidor** | Anti-cheat para CS 1.6 (AMX Mod X) y CS2 (CounterStrikeSharp), con escaneo automatico. | [Ver descargas](https://sentinelban.duckdns.org/descargar) |
+| **App Android (SentinelBan)** | Llevás tu comunidad en el celular: bans, avisos, estadísticas y más. | [Ver descargas](https://sentinelban.duckdns.org/descargar) |
+| **Plugin de servidor** | Anti-cheat para CS 1.6 (AMX Mod X) y CS2 (CounterStrikeSharp), con escaneo automático. | [Ver descargas](https://sentinelban.duckdns.org/descargar) |
+
+> El instalador de la PC todavía **no está firmado digitalmente**, así que Windows SmartScreen o el antivirus pueden avisar la primera vez. Es normal.
+
+## Qué detecta CheatSweep
+
+CheatSweep corre **en la PC** del jugador y **no modifica ni borra archivos**: solo revisa y entrega un informe. Busca:
+
+- **Procesos** sospechosos en ejecución y **DLLs** cargadas dentro del juego.
+- **Archivos** por nombre, hash y contenido.
+- **Minecraft**: mods y clientes.
+- **Rastros del sistema**: Prefetch y registro.
+- **Drivers vulnerables.**
+
+Para **CS 1.6** podés crear una **línea base** con el juego recién instalado y detectar cualquier `.dll` o `.exe` nuevo o modificado — así salen también los cheats que todavía no conocemos.
+
+Corre en **Windows** (y en Linux/macOS con menos funciones).
+
+## Cómo se usa (3 pasos)
+
+1. **Escaneá** la PC con CheatSweep y mirá el informe con puntaje y hallazgos.
+2. **Instalá** el plugin en tu servidor de CS 1.6 (AMX Mod X) o CS2 (CounterStrikeSharp).
+3. **Sumá SentinelBan** para el escaneo automático, los bans y los avisos en el celular.
+
+## SentinelBan: anticheat para tu servidor
+
+Sistema anti-cheat y de administración para comunidades de Counter-Strike: **agente en el servidor**, **panel web** y **app Android**. Incluye baneos (temporales y permanentes), avisos de evasión y de servidor caído, resumen semanal, estadísticas y notificaciones con acciones directas (banear o expulsar).
+
+## Preguntas frecuentes
+
+**¿Cómo sé si alguien usa cheats en CS 1.6?**
+Escaneá su PC con CheatSweep: te devuelve un puntaje y cada hallazgo explicado. Con SentinelBan, el escaneo se puede disparar automáticamente desde el servidor.
+
+**¿CheatSweep es gratis?**
+La descarga y el escaneo de la PC son gratis. El código del proyecto es privado.
+
+**¿Sirve para CS2 y Minecraft?**
+Sí. Además de **CS 1.6**, cubre **CS2** y **Minecraft** (mods y clientes).
+
+**¿Cambia o borra archivos?**
+No. CheatSweep solo revisa y genera un informe.
 
 ## Webs oficiales
 - **CheatSweep — Centro de reportes:** https://gnao20.github.io/CheatSweep-frontend/
 - **SentinelBan — web y panel:** https://sentinelban.duckdns.org/
 - **Descargas (app y plugin):** https://sentinelban.duckdns.org/descargar
 
-## Aviso legal
+## Aviso legal y derechos de autor
 © 2026-2035 **Akanetendo**. Todos los derechos reservados.
-Este proyecto **NO es software libre ni de codigo abierto**: es una **idea y un desarrollo propios de su autor**.
-Queda **completamente prohibido** vender, alquilar, sublicenciar o redistribuir este software o sus webs, darle **mal uso** (acosar, difamar o perjudicar a terceros, o publicar resultados falsos) o usarlo con fines comerciales sin autorizacion por escrito.
+
+Este proyecto **NO es software libre ni de código abierto**. Es una **idea y un desarrollo propios de su autor**.
+
+Queda **completamente prohibido** vender, alquilar, sublicenciar o redistribuir este software o sus webs, total o parcialmente, ni hacerlo pasar por propio; darle **mal uso** (acosar, difamar o perjudicar a terceros, o publicar resultados falsos o manipulados); o usarlo con fines comerciales sin autorización previa y por escrito del autor.
+
+Los textos, la identidad visual, los nombres **"CheatSweep"** y **"SentinelBan"** y la idea quedan reservados a su autor desde su primera publicación (2026).
 
 Leé la licencia completa en el archivo [LICENSE](LICENSE) del repositorio.
