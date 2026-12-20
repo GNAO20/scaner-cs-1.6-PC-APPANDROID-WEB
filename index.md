@@ -3,7 +3,7 @@
   <p><b>Anticheat para CS 1.6 y CS2</b> · escáner de cheats en la PC, plugin de servidor, panel web y app Android.</p>
 </div>
 
-**CheatSweep** es un **escáner anti-cheat (anti trampas)** que revisa la **PC del jugador** en busca de software de trampa y devuelve un informe con un puntaje y cada hallazgo explicado. **SentinelBan** es el **anticheat para servidores de Counter-Strike 1.6**: agente en el servidor, panel web y app Android.
+**CheatSweep** es un **escáner anti-cheat (anti trampas)** que revisa la **PC del jugador** en busca de software de trampa y devuelve un informe con un puntaje y cada hallazgo explicado. **[SentinelBan](https://sentinelban.duckdns.org/)** es el **anticheat para servidores de Counter-Strike 1.6**: agente en el servidor, panel web y app Android.
 
 Todo lo relacionado con **Counter-Strike 1.6** (y también **CS2** y **Minecraft**): el escáner de la PC, el plugin para servidores, la app de Android y las páginas web.
 
@@ -72,9 +72,9 @@ Sí. Además de **CS 1.6**, cubre **CS2** y **Minecraft** (mods y clientes).
 No. CheatSweep solo revisa y genera un informe.
 
 ## Webs oficiales
-- **CheatSweep — Centro de reportes:** https://gnao20.github.io/CheatSweep-frontend/
-- **SentinelBan — web y panel:** https://sentinelban.duckdns.org/
-- **Descargas (app y plugin):** https://sentinelban.duckdns.org/descargar
+- **CheatSweep — Centro de reportes:** [gnao20.github.io/CheatSweep-frontend](https://gnao20.github.io/CheatSweep-frontend/)
+- **SentinelBan — web y panel:** [sentinelban.duckdns.org](https://sentinelban.duckdns.org/)
+- **Descargas (app y plugin):** [sentinelban.duckdns.org/descargar](https://sentinelban.duckdns.org/descargar)
 
 ## Aviso legal y derechos de autor
 © 2026-2035 **Akanetendo**. Todos los derechos reservados.
@@ -86,3 +86,24 @@ Queda **completamente prohibido** vender, alquilar, sublicenciar o redistribuir 
 Los textos, la identidad visual, los nombres **"CheatSweep"** y **"SentinelBan"** y la idea quedan reservados a su autor desde su primera publicación (2026).
 
 Leé la licencia completa en el archivo [LICENSE](LICENSE) del repositorio.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SentinelBan",
+  "alternateName": "CheatSweep",
+  "applicationCategory": "SecurityApplication",
+  "operatingSystem": "Windows, Android",
+  "description": "Anticheat para servidores de Counter-Strike 1.6: agente en el servidor, panel web y app Android. CheatSweep escanea la PC del jugador y devuelve un informe con puntaje y hallazgos.",
+  "url": "https://sentinelban.duckdns.org/",
+  "downloadUrl": "https://sentinelban.duckdns.org/descargar",
+  "sameAs": [
+    "https://gnao20.github.io/CheatSweep-frontend/"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Akanetendo"
+  }
+}
+</script>

@@ -77,9 +77,9 @@ Sí. Además de **CS 1.6**, cubre **CS2** y **Minecraft** (mods y clientes).
 No. CheatSweep solo revisa y genera un informe.
 
 ## Webs oficiales
-- **CheatSweep — Centro de reportes:** https://gnao20.github.io/CheatSweep-frontend/
-- **SentinelBan — web y panel:** https://sentinelban.duckdns.org/
-- **Descargas (app y plugin):** https://sentinelban.duckdns.org/descargar
+- **CheatSweep — Centro de reportes:** [gnao20.github.io/CheatSweep-frontend](https://gnao20.github.io/CheatSweep-frontend/)
+- **SentinelBan — web y panel:** [sentinelban.duckdns.org](https://sentinelban.duckdns.org/)
+- **Descargas (app y plugin):** [sentinelban.duckdns.org/descargar](https://sentinelban.duckdns.org/descargar)
 
 ## Aviso legal y derechos de autor
 © 2026-2035 **Akanetendo**. Todos los derechos reservados.
