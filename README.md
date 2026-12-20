@@ -4,6 +4,10 @@
   <p><b>Anticheat para CS 1.6 y CS2</b> · escáner de cheats en la PC, plugin de servidor, panel web y app Android.</p>
 </div>
 
+## 🌐 Web oficial
+
+**[SentinelBan](https://sentinelban.duckdns.org/)** — anti-evasión de baneos para CS 1.6.
+
 **CheatSweep** es un **escáner anti-cheat (anti trampas)** que revisa la **PC del jugador** en busca de software de trampa y devuelve un informe con un puntaje y cada hallazgo explicado. **SentinelBan** es el **anticheat para servidores de Counter-Strike 1.6**: agente en el servidor, panel web y app Android.
 
 Todo lo relacionado con **Counter-Strike 1.6** (y también **CS2** y **Minecraft**): el escáner de la PC, el plugin para servidores, la app de Android y las páginas web.
