@@ -50,6 +50,44 @@ Para que funcione, el jugador **debe tener CheatSweep instalado** y **el juego a
 
 > **Importante:** el escaneo dentro del servidor **solo funciona con SentinelBan** y **requiere un plan mensual**. El escaneo manual de la PC sigue siendo gratis.
 
+## Novedades: lo que el escáner aporta a SentinelBan
+
+El escáner **CheatSweep** no solo entrega un informe: alimenta a **SentinelBan** con todo lo que ve en la PC del jugador. Estas son las novedades que ya implementamos gracias al escáner y a su **catálogo de firmas**.
+
+### Firmas en dos puertas (catálogo 50/50)
+
+Las firmas se reparten según **quién las puede medir**:
+
+- **Puerta 1 — agente (en el servidor):** firmas **conductuales** (bhop, strafe, aim, pared, scripts, exploits). El agente las mide **en plena partida**.
+- **Puerta 2 — escáner CheatSweep (en la PC):** firmas de **artefacto** (hash de archivo, módulo inyectado, ventana/overlay). El escáner las detecta **en el equipo**.
+
+Con las dos puertas el catálogo queda cubierto (**35 firmas conductuales + 15 de artefacto**). El panel muestra qué **puerta** mide cada firma.
+
+### Firmas que se calibran con el uso real (con aprobación humana)
+
+Dos firmas conductuales dependen de la población de tu servidor y se **calibran solas**, pero **nunca sin que vos lo apruebes**:
+
+- `bhop-mwheel` (salto atado a la rueda del mouse).
+- `aim-smoothness-unhuman` (giro demasiado parejo).
+
+El agente acumula **histogramas** (solo **conteos** por bucket, **sin** SteamID ni IP). La nube los suma por comunidad, el panel **propone un umbral** y el owner lo **aprueba**; el agente lo aplica **en vivo**.
+
+### Baneo por hardware (Hardware ID del escáner)
+
+El escáner publica un **Hardware ID** —una huella **opaca del equipo**— en el `userinfo` del jugador (`setinfo _sb_hwid`). Con esa señal, el **ban por hardware** alcanza al **equipo** aunque el tramposo cambie de cuenta, IP, nick e incluso Tracking ID. Se dispara desde el panel con el botón **Banear por hardware**.
+
+### Identidad anti-evasión ampliada
+
+Además del SteamID, la IP y el nick, SentinelBan suma el **Tracking ID** (persistente en el cliente) y el **Hardware ID** del escáner como **cuarta y quinta señal**. Cualquier señal que coincida vuelve a enganchar al jugador con su **huella** conocida: cambiar un dato ya no evade el ban.
+
+### Perfiles de firmas por servidor
+
+Cada firma tiene una **acción** configurable por servidor (su **perfil**): **registrar (log)**, **expulsar (kick)** o **banear (ban)**. Así podés tener un servidor más permisivo y otro más estricto usando la misma base de firmas.
+
+### Federación de firmas entre comunidades (opt-in)
+
+Las comunidades pueden **compartir e importar firmas** entre ellas, siempre que ambas lo acepten. Una firma nueva que descubre una comunidad sirve para todas.
+
 ## SentinelBan: anticheat para tu servidor
 
 Sistema anti-cheat y de administración para comunidades de Counter-Strike: **agente en el servidor**, **panel web** y **app Android**. Incluye baneos (temporales y permanentes), avisos de evasión y de servidor caído, resumen semanal, estadísticas y notificaciones con acciones directas (banear o expulsar).
