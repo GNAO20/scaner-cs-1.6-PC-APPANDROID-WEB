@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="https://gnao20.github.io/CheatSweep-frontend/assets/icon.svg" alt="CheatSweep: anticheat y escáner de cheats para CS 1.6" width="96">
+  <img src="https://gnao20.github.io/CheatSweep-frontend/assets/icon.svg" alt="CheatSweep: anticheat y escáner de cheats multi-juego" width="96">
   <h1>CheatSweep · SentinelBan</h1>
-  <p><b>Anticheat para CS 1.6 y CS2</b> · escáner de cheats en la PC, plugin de servidor, panel web y app Android.</p>
+  <p><b>Escáner anti-cheat multi-juego</b> (CS 1.6, CS2, GTA V/FiveM, Minecraft, Roblox y más) · informe en la PC, plugin de servidor, panel web y app Android.</p>
 </div>
 
 ## 🌐 Web oficial
 
 **[SentinelBan](https://sentinelban.duckdns.org/)** — anti-evasión de baneos para CS 1.6.
 
-**CheatSweep** es un **escáner anti-cheat (anti trampas)** que revisa la **PC del jugador** en busca de software de trampa y devuelve un informe con un puntaje y cada hallazgo explicado. **SentinelBan** es el **anticheat para servidores de Counter-Strike 1.6**: agente en el servidor, panel web y app Android.
+**CheatSweep** es un **escáner anti-cheat (anti trampas) multi-juego** que revisa la **PC del jugador** en busca de software de trampa y devuelve un informe con un puntaje y cada hallazgo explicado. **SentinelBan** es el **anticheat para servidores de Counter-Strike 1.6 / CS2**: agente en el servidor, panel web y app Android.
 
-Todo lo relacionado con **Counter-Strike 1.6** (y también **CS2** y **Minecraft**): el escáner de la PC, el plugin para servidores, la app de Android y las páginas web.
+Todo lo relacionado con el **escáner multi-juego** y el anticheat de servidores: el escáner de la PC (**CS 1.6, CS:S, CS:GO, CS2, GTA V y FiveM, Minecraft, Roblox** y cualquier juego), el plugin para servidores, la app de Android y las páginas web.
 
 > Este repositorio es la **página de presentación y descargas**. El código del proyecto es privado.
 
@@ -26,15 +26,16 @@ Todo lo relacionado con **Counter-Strike 1.6** (y también **CS2** y **Minecraft
 
 ## Qué detecta CheatSweep
 
-CheatSweep corre **en la PC** del jugador y **no modifica ni borra archivos**: solo revisa y entrega un informe. Busca:
+CheatSweep corre **en la PC** del jugador y **no modifica ni borra archivos**: solo revisa y entrega un informe. Es **multi-juego**: reconoce el juego por el **proceso y su carpeta**. Busca:
 
 - **Procesos** sospechosos en ejecución y **DLLs** cargadas dentro del juego.
 - **Archivos** por nombre, hash y contenido.
-- **Minecraft**: mods y clientes.
+- **Firmas por juego**: mod menus de **GTA V / FiveM** (Stand, Lynx, Dawn…), ejecutores de exploits de **Roblox**, cheats de **shooters** (CoD, Apex, PUBG, Rust), mods de **Minecraft** y cheats de **CS**.
+- **Trucos de hardware** (KMBox, Makcu, Ferrum, Cronus) y **drivers vulnerables**.
 - **Rastros del sistema**: Prefetch y registro.
-- **Drivers vulnerables.**
+- **Cualquier juego** que corra desde una carpeta de juegos.
 
-Para **CS 1.6** podés crear una **línea base** con el juego recién instalado y detectar cualquier `.dll` o `.exe` nuevo o modificado — así salen también los cheats que todavía no conocemos.
+Para cualquier juego podés crear una **línea base** con el juego recién instalado y detectar cualquier `.dll` o `.exe` nuevo o modificado — así salen también los cheats que todavía no conocemos.
 
 Corre en **Windows** (y en Linux/macOS con menos funciones).
 
@@ -108,8 +109,8 @@ Sí. Con **SentinelBan** (y un plan mensual), el admin pide el escaneo desde el 
 **¿CheatSweep es gratis?**
 La descarga y el escaneo manual de la PC son gratis. El **escaneo dentro del servidor** (con el plugin y SentinelBan) **requiere un plan mensual**.
 
-**¿Sirve para CS2 y Minecraft?**
-Sí. Además de **CS 1.6**, cubre **CS2** y **Minecraft** (mods y clientes).
+**¿Sirve para otros juegos?**
+Sí. El escáner es **multi-juego**: cubre **CS 1.6, CS:S, CS:GO, CS2, GTA V (y FiveM), Minecraft, Roblox** y **cualquier juego** por su carpeta.
 
 **¿Cambia o borra archivos?**
 No. CheatSweep solo revisa y genera un informe.
