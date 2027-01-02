@@ -56,6 +56,19 @@ Para que funcione, el jugador **debe tener CheatSweep instalado** y **el juego a
 
 > **Importante:** el escaneo dentro del servidor **solo funciona con SentinelBan** y **requiere un plan mensual**. El escaneo manual de la PC sigue siendo gratis.
 
+## Análisis de demos (DemoScan) — gratis
+
+Con **DemoScan** podés analizar una **demo (`.dem`) de CS 1.6** y ver, jugador por jugador, posibles indicios de trampa. Es **gratis y sin plan**, y **corre en tu PC**: la demo **nunca se sube**.
+
+- Lee demos **POV** (la del propio jugador) y **HLTV** (la del servidor).
+- Busca indicios de **aimbot** (snap, flick, suavizado, tiempo de reacción), **wallhack/visión** (prefire sin ver, seguimiento a través de paredes), **movimiento asistido o scripts** (bhop, autostrafe, longjump, giros fijos) y **exploits** (salir del mapa, teletransporte, volar).
+- Genera un informe **HTML y PDF** con una **ficha por jugador**, los hallazgos ordenados por severidad y la **evidencia** de cada uno (el momento del demo y qué se midió).
+- **Solo lee y reporta**: no modifica ni borra archivos.
+
+> **Todo hallazgo es una sospecha estadística, no una prueba.** Una demo es la grabación del *stream de red* (posiciones y ángulos), así que el informe dice "patrón compatible con…", nunca "usa X", y puede tener falsos positivos y falsos negativos.
+
+En el **modo servidor** (con SentinelBan), el agente graba cada mapa por **HLTV** y DemoScan lo analiza al terminar; a la nube sube **solo el resumen** del informe (la demo queda local).
+
 ## Novedades: lo que el escáner aporta a SentinelBan
 
 El escáner **CheatSweep** no solo entrega un informe: alimenta a **SentinelBan** con todo lo que ve en la PC del jugador. Estas son las novedades que ya implementamos gracias al escáner y a su **catálogo de firmas**.
@@ -107,7 +120,7 @@ Escaneá su PC con CheatSweep: te devuelve un puntaje y cada hallazgo explicado.
 Sí. Con **SentinelBan** (y un plan mensual), el admin pide el escaneo desde el servidor y el jugador —que debe tener **CheatSweep instalado** y el juego abierto— lo corre al instante; el informe se sube solo a la web.
 
 **¿CheatSweep es gratis?**
-La descarga y el escaneo manual de la PC son gratis. El **escaneo dentro del servidor** (con el plugin y SentinelBan) **requiere un plan mensual**.
+La descarga y el escaneo manual de la PC son gratis. El **análisis de demos (DemoScan)** también es **gratis y sin plan**. El **escaneo dentro del servidor** (con el plugin y SentinelBan) **requiere un plan mensual**.
 
 **¿Sirve para otros juegos?**
 Sí. El escáner es **multi-juego**: cubre **CS 1.6, CS:S, CS:GO, CS2, GTA V (y FiveM), Minecraft, Roblox** y **cualquier juego** por su carpeta.
